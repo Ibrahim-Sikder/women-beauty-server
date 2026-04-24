@@ -1,0 +1,11 @@
+[
+  {
+    "status": "failed",
+    "error": "Command failed: mongodump --db=women-beauty --archive=/home/ibrahim-sikder/Desktop/softypy/neelabh/neelabh-server/public/women-beauty.gzip --gzip\n/bin/sh: 1: mongodump: not found\n",
+    "code": null,
+    "signal": null,
+    "backupStartTime": "2026-03-02T09:06:35.723Z",
+    "backupEndTime": "2026-03-02T09:06:35.747Z",
+    "archivePath": "/home/ibrahim-sikder/Desktop/softypy/neelabh/neelabh-server/public/women-beauty.gzip"
+  }
+]

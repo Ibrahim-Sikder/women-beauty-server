@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "/home/ibrahim-sikder/Desktop/softypy/neelabh/neelabh-server/logs/.fe3b4350f8a37b385b1b172cd535a4a770c1ede2-audit.json",
+    "files": [
+        {
+            "date": 1776241469024,
+            "name": "/home/ibrahim-sikder/Desktop/softypy/neelabh/neelabh-server/logs/error-2026-04-15.log",
+            "hash": "39bd498b160afffce5624cfcc98e933c4e163f7822ab50395f225b9ed6e9a15b"
+        }
+    ],
+    "hashType": "sha256"
+}
